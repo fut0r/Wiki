@@ -1,7 +1,7 @@
 # ArabDev Wiki
 
-The ArabDev 1.5 guide contains 29 articles in Arabic and English about using the platform,
-account safety, troubleshooting and development.
+The ArabDev 2.1 guide contains 30 articles in Arabic and English about using the platform,
+Google and GitHub sign-in, the public GitHub showcase, account safety, troubleshooting and development.
 
 Live at **https://wiki.arabdev.site**
 
